@@ -1,0 +1,14 @@
+name: overcurrent-motor-shutdown-latency
+# Executable YAML test steps are added in the orchestrator milestone.
+channel: 0
+limits:
+  shutdown_latency_us: 5000
+steps:
+  - action: INJECT_FAULT
+    mode: OVERCURRENT
+    value: 2500
+  - action: WAIT_PWM_ACTIVE
+    channel: 0
+  - action: ASSERT_PIN_LOW
+    channel: 1
+    within_us: 5000

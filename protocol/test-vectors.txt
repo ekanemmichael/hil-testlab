@@ -1,0 +1,6 @@
+# Canonical HIL v1 packet; offsets are defined in PROTOCOL.md
+fields: cmd_id=02 channel=07 flags=1234 timestamp_us=01020304 value=a1b2c3d4
+raw_without_crc: 0207341204030201d4c3b2a10000
+crc16_ccitt_false: 0x6AD6 (stored bytes: d6 6a)
+raw_packet: 0207341204030201d4c3b2a10000d66a
+cobs_frame_with_delimiter: 0d0207341204030201d4c3b2a10103d66a00
