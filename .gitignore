@@ -1,5 +1,6 @@
 .DS_Store
 build/
+.cloudflare/
 cmake-build-*/
 firmware-probe/build/
 orchestrator/target/

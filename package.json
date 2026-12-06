@@ -1,0 +1,8 @@
+{
+  "name": "hil-test-lab",
+  "private": true,
+  "description": "Low-cost Hardware-in-the-Loop test lab project and Cloudflare status page",
+  "scripts": {
+    "deploy:site": "npx cf@1.0.0-rc.7 deploy ./site"
+  }
+}
